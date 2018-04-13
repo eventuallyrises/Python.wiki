@@ -1,5 +1,5 @@
 ##  I'm working toward Data Scientist currently.
-** As I learn the pieces and paths, I will track them here, in part to learn more about GitHub **
+****As I learn the pieces and paths, I will track them here, in part to learn more about GitHub
 1: Code Academy - Python (syntax, basic structure)- 100%
 2: Khan Academy - Statistics  
 3: Code Wars - 8 Kyu, Rank:   
