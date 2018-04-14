@@ -7,3 +7,4 @@ _As I learn the pieces and paths, I will track them here, in part to learn more 
 4: Coderbyte - 11 points, Rank: 3000+  
 5: Data Quest - Data Analyst Path (Free Parts) -   
 6: https://regexone.com/lesson/introduction_abcs - Learn Regular Expressions [x]
+7:https://regexone.com/references/python - Regular expressions in Python 3 []
